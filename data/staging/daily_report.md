@@ -1,6 +1,6 @@
 # Daily Coach Report
 
-- Generated: 2026-12-01T13:34:05.155081+11:00
+- Generated: 2026-12-01T21:50:00.644679+11:00
 - Conclusion: 恢复较好，今天可以正常训练；是否加码仍要看主观感觉和当天安排。
 - Today suggestion: 优先做正常训练。若中午有重腿力量，下午跑步保持轻松；若下午想做质量跑，中午力量只做上肢或核心。
 
@@ -55,37 +55,37 @@
 - atl_ctl_ratio: 0.47
 
 ## Yesterday Primary Activity
-- id: i214411488
-- start_date_local: 2026-11-25 18:47:16
-- name: 跑步机
-- type: VirtualRun
-- moving_time_sec: 2148
-- elapsed_time_sec: 2151
-- distance_m: 6000.0
-- distance_km: 6.0
-- average_heartrate: 143
-- max_heartrate: 152
-- average_speed: 2.79
-- max_speed: 2.976
+- id: i216825414
+- start_date_local: 2026-12-01 18:42:23
+- name: 室内骑行
+- type: VirtualRide
+- moving_time_sec: 2606
+- elapsed_time_sec: 2606
+- distance_m: None
+- distance_km: None
+- average_heartrate: None
+- max_heartrate: None
+- average_speed: 0.0
+- max_speed: None
 - total_elevation_gain: None
-- calories: 361
-- average_cadence: 80.21079
-- pace: 2.793296
-- threshold_pace: 3.8022814
-- icu_training_load: 28
-- icu_intensity: 68.47169
-- icu_fitness: 13.771523
-- icu_fatigue: 13.277413
+- calories: 0
+- average_cadence: None
+- pace: None
+- threshold_pace: None
+- icu_training_load: None
+- icu_intensity: None
+- icu_fitness: 11.9382305
+- icu_fatigue: 5.6345735
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
 - selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-11-30', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
-- classification: {'label': 'easy_aerobic_run', 'speed_vs_threshold_ratio': 0.734, 'reason': '整体更像常规有氧，而不是恢复跑', 'distance_km': 6.0, 'duration_min': 35.8}
+- classification: {'label': 'ride', 'speed_vs_threshold_ratio': None, 'reason': '骑行活动，按骑行负荷解释', 'distance_km': None, 'duration_min': 43.4}
 
 ## 7-Day Activity Trend
 - window_start: 2026-11-25
 - window_end: 2026-12-01
-- activity_count: 1
+- activity_count: 2
 - total_training_load: 28.0
 - avg_training_load: 28.0
 - run_count: 1
