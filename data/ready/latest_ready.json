@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T04:27:12.733225+11:00",
+  "generated_at": "2026-12-04T02:53:47.584180+11:00",
   "timezone": "Australia/Sydney",
   "source": "Intervals.icu API",
   "data_status": {
-    "today_date": "2026-12-03",
-    "recovery_date": "2026-12-03",
-    "training_state_date": "2026-12-03",
+    "today_date": "2026-12-04",
+    "recovery_date": "2026-12-04",
+    "training_state_date": "2026-12-04",
     "recovery_is_fresh": true,
     "training_state_is_fresh": true
   },
@@ -13,9 +13,9 @@
   "today_training_suggestion": "避免双强度，同一天只保留一个主要刺激；更稳的是轻松跑、上肢力量或低负荷日。",
   "internal_score": 0,
   "recovery": {
-    "date": "2026-12-03 00:00:00",
+    "date": "2026-12-04 00:00:00",
     "weight": null,
-    "resting_hr": 45.0,
+    "resting_hr": 44.0,
     "hrv": null,
     "hrv_sdnn": null,
     "readiness": null,
@@ -33,27 +33,27 @@
     "injury": null
   },
   "recovery_trend_7d": {
-    "window_start": "2026-11-27",
-    "window_end": "2026-12-03",
+    "window_start": "2026-11-28",
+    "window_end": "2026-12-04",
     "days_with_recovery_data": 7,
-    "avg_sleep_hours": 8.14,
-    "min_sleep_hours": 6.6,
-    "avg_sleep_score": 91.8,
-    "avg_hrv": 78.4,
-    "avg_resting_hr": 45.71,
+    "avg_sleep_hours": 7.93,
+    "min_sleep_hours": 6.43,
+    "avg_sleep_score": 89.6,
+    "avg_hrv": 77.4,
+    "avg_resting_hr": 45.86,
     "avg_sleeping_hr": null,
     "low_sleep_score_days": 0
   },
   "training_state": {
-    "date": "2026-12-03 00:00:00",
-    "ctl": 11.957435,
-    "atl": 7.1192694,
-    "ramp_rate": -1.4900684,
+    "date": "2026-12-04 00:00:00",
+    "ctl": 11.676096,
+    "atl": 6.1715374,
+    "ramp_rate": -1.4550104,
     "ctl_load": 0.0,
     "atl_load": 0.0,
     "ride_eftp": null,
     "run_eftp": null,
-    "atl_ctl_ratio": 0.6
+    "atl_ctl_ratio": 0.53
   },
   "yesterday_activity": {
     "id": "i217232791",
@@ -81,16 +81,10 @@
     "icu_average_watts": null,
     "icu_normalized_watts": null,
     "selection_meta": {
-      "selection_mode": "primary_activity_of_day",
+      "selection_mode": "latest_activity_fallback",
       "candidate_count": 1,
-      "candidate_types": [
-        "VirtualRun"
-      ],
-      "selected_type": "VirtualRun",
-      "selected_training_load": 25.0,
-      "selected_moving_time_sec": 1611.0,
-      "selection_rule": "先选主训练类型（Run/Workout/Ride），再优先 Run，之后按训练负荷、时长、开始时间排序。",
-      "target_date": "2026-12-02"
+      "target_date": "2026-12-03",
+      "selection_rule": "昨天没有活动，回退到最近一条活动。"
     },
     "classification": {
       "label": "easy_aerobic_run",
@@ -101,8 +95,8 @@
     }
   },
   "activity_trend_7d": {
-    "window_start": "2026-11-27",
-    "window_end": "2026-12-03",
+    "window_start": "2026-11-28",
+    "window_end": "2026-12-04",
     "activity_count": 2,
     "total_training_load": 25.0,
     "avg_training_load": 25.0,
