@@ -1,26 +1,26 @@
 # Daily Coach Report
 
-- Generated: 2026-12-07T08:13:20.120341+11:00
+- Generated: 2026-12-07T13:03:39.314601+11:00
 - Conclusion: 恢复较好，今天可以正常训练；是否加码仍要看主观感觉和当天安排。
 - Today suggestion: 优先做正常训练。若中午有重腿力量，下午跑步保持轻松；若下午想做质量跑，中午力量只做上肢或核心。
 
 ## Data Status
 - today_date: 2026-12-07
-- recovery_date: 2026-12-06
+- recovery_date: 2026-12-07
 - training_state_date: 2026-12-07
-- recovery_is_fresh: False
+- recovery_is_fresh: True
 - training_state_is_fresh: True
 
 ## Recovery
-- date: 2026-12-06 00:00:00
+- date: 2026-12-07 00:00:00
 - weight: None
-- resting_hr: 41.0
-- hrv: 78.0
+- resting_hr: 44.0
+- hrv: 75.0
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: 33120.0
-- sleep_hours: 9.2
-- sleep_score: 95.0
+- sleep_secs: 32391.0
+- sleep_hours: 9.0
+- sleep_score: 92.0
 - sleep_quality: 1.0
 - avg_sleeping_hr: None
 - spo2: None
@@ -34,12 +34,12 @@
 ## 7-Day Recovery Trend
 - window_start: 2026-12-01
 - window_end: 2026-12-07
-- days_with_recovery_data: 6
-- avg_sleep_hours: 7.28
+- days_with_recovery_data: 7
+- avg_sleep_hours: 7.63
 - min_sleep_hours: 6.43
-- avg_sleep_score: 87.0
-- avg_hrv: 80.25
-- avg_resting_hr: 46.5
+- avg_sleep_score: 88.0
+- avg_hrv: 79.2
+- avg_resting_hr: 46.14
 - avg_sleeping_hr: None
 - low_sleep_score_days: 0
 
@@ -92,5 +92,4 @@
 - run_distance_km: 12.0
 
 ## Signals To Watch
-- 今天晨间恢复数据可能还未同步完成，当前恢复判断可能仍沿用前一日数据
 - 昨天主训练并非恢复跑，今天不宜机械加码
