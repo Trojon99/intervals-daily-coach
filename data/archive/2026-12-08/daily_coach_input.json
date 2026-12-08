@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-08T12:28:03.016114+11:00",
+  "timezone": "Australia/Sydney",
+  "source": "Intervals.icu API",
+  "data_status": {
+    "today_date": "2026-12-08",
+    "recovery_date": "2026-12-08",
+    "training_state_date": "2026-12-08",
+    "recovery_is_fresh": true,
+    "training_state_is_fresh": true
+  },
+  "conclusion": "恢复较好，今天可以正常训练；是否加码仍要看主观感觉和当天安排。",
+  "today_training_suggestion": "优先做正常训练。若中午有重腿力量，下午跑步保持轻松；若下午想做质量跑，中午力量只做上肢或核心。",
+  "internal_score": 4,
+  "recovery": {
+    "date": "2026-12-08 00:00:00",
+    "weight": null,
+    "resting_hr": 44.0,
+    "hrv": 72.0,
+    "hrv_sdnn": null,
+    "readiness": null,
+    "sleep_secs": 28740.0,
+    "sleep_hours": 7.98,
+    "sleep_score": 90.0,
+    "sleep_quality": 1.0,
+    "avg_sleeping_hr": null,
+    "spo2": null,
+    "fatigue": null,
+    "soreness": null,
+    "stress": null,
+    "mood": null,
+    "motivation": null,
+    "injury": null
+  },
+  "recovery_trend_7d": {
+    "window_start": "2026-12-02",
+    "window_end": "2026-12-08",
+    "days_with_recovery_data": 7,
+    "avg_sleep_hours": 7.69,
+    "min_sleep_hours": 6.43,
+    "avg_sleep_score": 88.33,
+    "avg_hrv": 78.0,
+    "avg_resting_hr": 42.57,
+    "avg_sleeping_hr": null,
+    "low_sleep_score_days": 0
+  },
+  "training_state": {
+    "date": "2026-12-08 00:00:00",
+    "ctl": 12.701505,
+    "atl": 13.318554,
+    "ramp_rate": 0.7632742,
+    "ctl_load": 0.0,
+    "atl_load": 0.0,
+    "ride_eftp": null,
+    "run_eftp": null,
+    "atl_ctl_ratio": 1.05
+  },
+  "yesterday_activity": {
+    "id": "i219377719",
+    "start_date_local": "2026-12-07 19:02:06",
+    "name": "Canberra Running",
+    "type": "Run",
+    "moving_time_sec": 2388,
+    "elapsed_time_sec": 2389,
+    "distance_m": 7604.22,
+    "distance_km": 7.6,
+    "average_heartrate": 156.0,
+    "max_heartrate": 171.0,
+    "average_speed": 3.183,
+    "max_speed": 3.956,
+    "total_elevation_gain": 59.528015,
+    "calories": 470,
+    "average_cadence": 83.83389,
+    "pace": 3.184347,
+    "threshold_pace": 3.8022814,
+    "icu_training_load": 41.0,
+    "icu_intensity": 78.61873,
+    "icu_fitness": 13.00755,
+    "icu_fatigue": 15.363817,
+    "icu_eftp": null,
+    "icu_average_watts": null,
+    "icu_normalized_watts": null,
+    "selection_meta": {
+      "selection_mode": "primary_activity_of_day",
+      "candidate_count": 1,
+      "candidate_types": [
+        "Run"
+      ],
+      "selected_type": "Run",
+      "selected_training_load": 41.0,
+      "selected_moving_time_sec": 2388.0,
+      "selection_rule": "先选主训练类型（Run/Workout/Ride），再优先 Run，之后按训练负荷、时长、开始时间排序。",
+      "target_date": "2026-12-07"
+    },
+    "classification": {
+      "label": "easy_aerobic_run",
+      "speed_vs_threshold_ratio": 0.837,
+      "reason": "整体更像常规有氧，而不是恢复跑",
+      "distance_km": 7.6,
+      "duration_min": 39.8
+    }
+  },
+  "activity_trend_7d": {
+    "window_start": "2026-12-02",
+    "window_end": "2026-12-08",
+    "activity_count": 3,
+    "total_training_load": 117.0,
+    "avg_training_load": 39.0,
+    "run_count": 3,
+    "run_distance_km": 19.61
+  },
+  "health_signals_to_watch": [],
+  "analysis_order": [
+    "direct_conclusion",
+    "recovery",
+    "yesterday_activity",
+    "training_state",
+    "today_training_suggestion",
+    "health_signals_to_watch"
+  ]
+}
