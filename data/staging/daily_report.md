@@ -1,6 +1,6 @@
 # Daily Coach Report
 
-- Generated: 2026-12-10T13:33:27.789655+11:00
+- Generated: 2026-12-10T20:01:31.201500+11:00
 - Conclusion: 恢复偏弱，今天不适合高强度，优先恢复。
 - Today suggestion: 更适合休息、走路、拉伸或非常轻的恢复活动。若有不适或疲劳延续，连续观察。
 
@@ -45,52 +45,54 @@
 
 ## Training State
 - date: 2026-12-10 00:00:00
-- ctl: 12.110846
-- atl: 10.008591
-- ramp_rate: 0.15341091
-- ctl_load: 0.0
-- atl_load: 0.0
+- ctl: 13.263733
+- atl: 16.531574
+- ramp_rate: 1.3062983
+- ctl_load: 49.0
+- atl_load: 49.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 0.83
+- atl_ctl_ratio: 1.25
 
 ## Yesterday Primary Activity
-- id: i219377719
-- start_date_local: 2026-12-07 19:02:06
+- id: i220749814
+- start_date_local: 2026-12-10 19:14:19
 - name: Canberra Running
 - type: Run
-- moving_time_sec: 2388
-- elapsed_time_sec: 2389
-- distance_m: 7604.22
-- distance_km: 7.6
-- average_heartrate: 156.0
-- max_heartrate: 171.0
-- average_speed: 3.183
-- max_speed: 3.956
-- total_elevation_gain: 59.528015
-- calories: 470
-- average_cadence: 83.83389
-- pace: 3.184347
+- moving_time_sec: 2301
+- elapsed_time_sec: 2305
+- distance_m: 7608.47
+- distance_km: 7.61
+- average_heartrate: 167.0
+- max_heartrate: 185.0
+- average_speed: 3.304
+- max_speed: 4.05
+- total_elevation_gain: 57.880554
+- calories: 488
+- average_cadence: 83.52524
+- pace: 3.306593
 - threshold_pace: 3.8022814
-- icu_training_load: 41.0
-- icu_intensity: 78.61873
-- icu_fitness: 13.00755
-- icu_fatigue: 15.363817
+- icu_training_load: 49.0
+- icu_intensity: 87.5
+- icu_fitness: 13.263733
+- icu_fatigue: 16.531574
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
 - selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-09', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
-- classification: {'label': 'easy_aerobic_run', 'speed_vs_threshold_ratio': 0.837, 'reason': '整体更像常规有氧，而不是恢复跑', 'distance_km': 7.6, 'duration_min': 39.8}
+- classification: {'label': 'moderate_to_hard_run', 'speed_vs_threshold_ratio': 0.869, 'reason': '心率/负荷/配速至少一项偏高，不应视作恢复跑', 'distance_km': 7.61, 'duration_min': 38.4}
 
 ## 7-Day Activity Trend
 - window_start: 2026-12-04
 - window_end: 2026-12-10
-- activity_count: 2
-- total_training_load: 92.0
-- avg_training_load: 46.0
-- run_count: 2
-- run_distance_km: 14.61
+- activity_count: 3
+- total_training_load: 141.0
+- avg_training_load: 47.0
+- run_count: 3
+- run_distance_km: 22.22
 
 ## Signals To Watch
 - 昨晚睡眠明显低于近7天均值
 - HRV 低于近7天均值，恢复可能偏弱
+- ATL/CTL 偏高，近期负荷堆积需要留意
+- 昨天主训练并非恢复跑，今天不宜机械加码
