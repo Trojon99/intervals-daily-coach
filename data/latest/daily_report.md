@@ -1,8 +1,8 @@
 # Daily Coach Report
 
-- Generated: 2026-12-11T16:27:01.124426+11:00
-- Conclusion: 恢复较好，今天可以正常训练；是否加码仍要看主观感觉和当天安排。
-- Today suggestion: 优先做正常训练。若中午有重腿力量，下午跑步保持轻松；若下午想做质量跑，中午力量只做上肢或核心。
+- Generated: 2026-12-11T21:37:15.286048+11:00
+- Conclusion: 恢复尚可，今天适合常规有氧或中等训练，不建议激进加码。
+- Today suggestion: 以轻松跑或常规有氧为主。只有在主观状态也不错时，才考虑中等质量训练。
 
 ## Data Status
 - today_date: 2026-12-11
@@ -45,14 +45,14 @@
 
 ## Training State
 - date: 2026-12-11 00:00:00
-- ctl: 12.951659
-- atl: 14.330856
-- ramp_rate: 1.2755632
-- ctl_load: 0.0
-- atl_load: 0.0
+- ctl: 13.963377
+- atl: 20.055107
+- ramp_rate: 2.287281
+- ctl_load: 43.0
+- atl_load: 43.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 1.11
+- atl_ctl_ratio: 1.44
 
 ## Yesterday Primary Activity
 - id: i220749814
@@ -85,11 +85,12 @@
 ## 7-Day Activity Trend
 - window_start: 2026-12-05
 - window_end: 2026-12-11
-- activity_count: 3
-- total_training_load: 141.0
-- avg_training_load: 47.0
-- run_count: 3
-- run_distance_km: 22.22
+- activity_count: 4
+- total_training_load: 184.0
+- avg_training_load: 46.0
+- run_count: 4
+- run_distance_km: 29.83
 
 ## Signals To Watch
+- ATL/CTL 偏高，近期负荷堆积需要留意
 - 昨天主训练并非恢复跑，今天不宜机械加码
