@@ -1,27 +1,27 @@
 # Daily Coach Report
 
-- Generated: 2026-12-16T20:51:19.725616+11:00
-- Conclusion: 恢复偏弱，今天不适合高强度，优先恢复。
-- Today suggestion: 更适合休息、走路、拉伸或非常轻的恢复活动。若有不适或疲劳延续，连续观察。
+- Generated: 2026-12-17T07:51:17.071626+11:00
+- Conclusion: 恢复尚可，今天适合常规有氧或中等训练，不建议激进加码。
+- Today suggestion: 以轻松跑或常规有氧为主。只有在主观状态也不错时，才考虑中等质量训练。
 
 ## Data Status
-- today_date: 2026-12-16
-- recovery_date: 2026-12-16
-- training_state_date: 2026-12-16
+- today_date: 2026-12-17
+- recovery_date: 2026-12-17
+- training_state_date: 2026-12-17
 - recovery_is_fresh: True
 - training_state_is_fresh: True
 
 ## Recovery
-- date: 2026-12-16 00:00:00
+- date: 2026-12-17 00:00:00
 - weight: None
 - resting_hr: 41.0
-- hrv: 84.0
+- hrv: 80.0
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: 21480.0
-- sleep_hours: 5.97
-- sleep_score: 79.0
-- sleep_quality: 3.0
+- sleep_secs: 23040.0
+- sleep_hours: 6.4
+- sleep_score: 81.0
+- sleep_quality: 2.0
 - avg_sleeping_hr: None
 - spo2: None
 - fatigue: None
@@ -32,66 +32,65 @@
 - injury: None
 
 ## 7-Day Recovery Trend
-- window_start: 2026-12-10
-- window_end: 2026-12-16
+- window_start: 2026-12-11
+- window_end: 2026-12-17
 - days_with_recovery_data: 7
-- avg_sleep_hours: 7.33
+- avg_sleep_hours: 7.37
 - min_sleep_hours: 5.97
-- avg_sleep_score: 84.14
-- avg_hrv: 79.43
-- avg_resting_hr: 42.14
+- avg_sleep_score: 84.57
+- avg_hrv: 80.71
+- avg_resting_hr: 41.57
 - avg_sleeping_hr: None
 - low_sleep_score_days: 0
 
 ## Training State
-- date: 2026-12-16 00:00:00
-- ctl: 15.2884035
-- atl: 22.34922
-- ramp_rate: 2.885744
+- date: 2026-12-17 00:00:00
+- ctl: 14.928693
+- atl: 19.374044
+- ramp_rate: 1.6649599
 - ctl_load: 0.0
 - atl_load: 0.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 1.46
+- atl_ctl_ratio: 1.3
 
 ## Yesterday Primary Activity
-- id: i222936775
-- start_date_local: 2026-12-15 19:28:56
-- name: Canberra Running
-- type: Run
-- moving_time_sec: 2212
-- elapsed_time_sec: 2213
-- distance_m: 7004.25
-- distance_km: 7.0
-- average_heartrate: 153
-- max_heartrate: 174
-- average_speed: 3.165
-- max_speed: 3.471
-- total_elevation_gain: 56.802002
-- calories: 446
-- average_cadence: 85.26323
-- pace: 3.1664784
-- threshold_pace: 3.8022814
-- icu_training_load: 36
-- icu_intensity: 76.543785
+- id: i222936796
+- start_date_local: 2026-12-15 20:06:21
+- name: Canberra Walking
+- type: Walk
+- moving_time_sec: 790
+- elapsed_time_sec: 800
+- distance_m: 1102.46
+- distance_km: 1.1
+- average_heartrate: 114
+- max_heartrate: 140
+- average_speed: 1.388
+- max_speed: 1.782
+- total_elevation_gain: 8.0
+- calories: 68
+- average_cadence: 57.338345
+- pace: 1.3955189
+- threshold_pace: None
+- icu_training_load: 6
+- icu_intensity: 52.0266
 - icu_fitness: 15.656781
 - icu_fatigue: 25.781279
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
-- selection_meta: {'selection_mode': 'primary_activity_of_day', 'candidate_count': 2, 'candidate_types': ['Run', 'Walk'], 'selected_type': 'Run', 'selected_training_load': 36.0, 'selected_moving_time_sec': 2212.0, 'selection_rule': '先选主训练类型（Run/Workout/Ride），再优先 Run，之后按训练负荷、时长、开始时间排序。', 'target_date': '2026-12-15'}
-- classification: {'label': 'easy_aerobic_run', 'speed_vs_threshold_ratio': 0.832, 'reason': '整体更像常规有氧，而不是恢复跑', 'distance_km': 7.0, 'duration_min': 36.9}
+- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-16', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
+- classification: {'label': 'other_activity', 'speed_vs_threshold_ratio': None, 'reason': '非核心跑步类型，暂按其他活动处理', 'distance_km': 1.1, 'duration_min': 13.2}
 
 ## 7-Day Activity Trend
-- window_start: 2026-12-10
-- window_end: 2026-12-16
-- activity_count: 7
-- total_training_load: 222.0
-- avg_training_load: 31.7
-- run_count: 5
-- run_distance_km: 36.42
+- window_start: 2026-12-11
+- window_end: 2026-12-17
+- activity_count: 6
+- total_training_load: 173.0
+- avg_training_load: 28.8
+- run_count: 4
+- run_distance_km: 28.81
 
 ## Signals To Watch
-- 昨晚睡眠时长偏短，优先按恢复不足处理
 - 昨晚睡眠明显低于近7天均值
 - ATL/CTL 偏高，近期负荷堆积需要留意
