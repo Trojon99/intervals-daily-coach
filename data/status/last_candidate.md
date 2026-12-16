@@ -1,6 +1,6 @@
 # Daily Coach Report
 
-- Generated: 2026-12-16T03:01:18.303233+11:00
+- Generated: 2026-12-16T16:39:20.956153+11:00
 - Conclusion: 恢复偏弱，今天不适合高强度，优先恢复。
 - Today suggestion: 更适合休息、走路、拉伸或非常轻的恢复活动。若有不适或疲劳延续，连续观察。
 
@@ -14,14 +14,14 @@
 ## Recovery
 - date: 2026-12-16 00:00:00
 - weight: None
-- resting_hr: 82.0
-- hrv: None
+- resting_hr: 41.0
+- hrv: 84.0
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: None
-- sleep_hours: None
-- sleep_score: None
-- sleep_quality: None
+- sleep_secs: 21480.0
+- sleep_hours: 5.97
+- sleep_score: 79.0
+- sleep_quality: 3.0
 - avg_sleeping_hr: None
 - spo2: None
 - fatigue: None
@@ -35,11 +35,11 @@
 - window_start: 2026-12-10
 - window_end: 2026-12-16
 - days_with_recovery_data: 7
-- avg_sleep_hours: 7.56
-- min_sleep_hours: 6.12
-- avg_sleep_score: 85.0
-- avg_hrv: 78.67
-- avg_resting_hr: 48.0
+- avg_sleep_hours: 7.33
+- min_sleep_hours: 5.97
+- avg_sleep_score: 84.14
+- avg_hrv: 79.43
+- avg_resting_hr: 42.14
 - avg_sleeping_hr: None
 - low_sleep_score_days: 0
 
@@ -92,5 +92,6 @@
 - run_distance_km: 36.42
 
 ## Signals To Watch
-- 静息心率高于近7天均值，需留意疲劳或压力
+- 昨晚睡眠时长偏短，优先按恢复不足处理
+- 昨晚睡眠明显低于近7天均值
 - ATL/CTL 偏高，近期负荷堆积需要留意
