@@ -1,14 +1,14 @@
 # Daily Coach Report
 
-- Generated: 2026-12-17T13:28:21.387750+11:00
+- Generated: 2026-12-18T05:59:22.062029+11:00
 - Conclusion: 恢复尚可，今天适合常规有氧或中等训练，不建议激进加码。
 - Today suggestion: 以轻松跑或常规有氧为主。只有在主观状态也不错时，才考虑中等质量训练。
 
 ## Data Status
-- today_date: 2026-12-17
+- today_date: 2026-12-18
 - recovery_date: 2026-12-17
-- training_state_date: 2026-12-17
-- recovery_is_fresh: True
+- training_state_date: 2026-12-18
+- recovery_is_fresh: False
 - training_state_is_fresh: True
 
 ## Recovery
@@ -32,27 +32,27 @@
 - injury: None
 
 ## 7-Day Recovery Trend
-- window_start: 2026-12-11
-- window_end: 2026-12-17
-- days_with_recovery_data: 7
-- avg_sleep_hours: 7.37
+- window_start: 2026-12-12
+- window_end: 2026-12-18
+- days_with_recovery_data: 6
+- avg_sleep_hours: 7.11
 - min_sleep_hours: 5.97
-- avg_sleep_score: 84.57
-- avg_hrv: 80.71
-- avg_resting_hr: 41.57
+- avg_sleep_score: 84.33
+- avg_hrv: 82.0
+- avg_resting_hr: 41.5
 - avg_sleeping_hr: None
 - low_sleep_score_days: 0
 
 ## Training State
-- date: 2026-12-17 00:00:00
-- ctl: 14.928693
-- atl: 19.374044
-- ramp_rate: 1.6649599
+- date: 2026-12-18 00:00:00
+- ctl: 14.577446
+- atl: 16.794931
+- ramp_rate: 0.614069
 - ctl_load: 0.0
 - atl_load: 0.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 1.3
+- atl_ctl_ratio: 1.15
 
 ## Yesterday Primary Activity
 - id: i222936796
@@ -79,18 +79,17 @@
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
-- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-16', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
+- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-17', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
 - classification: {'label': 'other_activity', 'speed_vs_threshold_ratio': None, 'reason': '非核心跑步类型，暂按其他活动处理', 'distance_km': 1.1, 'duration_min': 13.2}
 
 ## 7-Day Activity Trend
-- window_start: 2026-12-11
-- window_end: 2026-12-17
-- activity_count: 6
-- total_training_load: 173.0
-- avg_training_load: 28.8
-- run_count: 4
-- run_distance_km: 28.81
+- window_start: 2026-12-12
+- window_end: 2026-12-18
+- activity_count: 5
+- total_training_load: 130.0
+- avg_training_load: 26.0
+- run_count: 3
+- run_distance_km: 21.2
 
 ## Signals To Watch
-- 昨晚睡眠明显低于近7天均值
-- ATL/CTL 偏高，近期负荷堆积需要留意
+- 今天晨间恢复数据可能还未同步完成，当前恢复判断可能仍沿用前一日数据

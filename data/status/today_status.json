@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-17T13:28:21.387750+11:00",
+  "checked_at": "2026-12-18T05:59:22.062029+11:00",
   "timezone": "Australia/Sydney",
-  "ready": true,
-  "published_latest": true,
+  "ready": false,
+  "published_latest": false,
   "data_status": {
-    "today_date": "2026-12-17",
+    "today_date": "2026-12-18",
     "recovery_date": "2026-12-17",
-    "training_state_date": "2026-12-17",
-    "recovery_is_fresh": true,
+    "training_state_date": "2026-12-18",
+    "recovery_is_fresh": false,
     "training_state_is_fresh": true
   }
 }
