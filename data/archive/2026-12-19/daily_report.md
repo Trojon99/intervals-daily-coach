@@ -1,8 +1,8 @@
 # Daily Coach Report
 
-- Generated: 2026-12-19T05:28:29.789050+11:00
-- Conclusion: 恢复一般，今天更适合轻松有氧或降强度。
-- Today suggestion: 避免双强度，同一天只保留一个主要刺激；更稳的是轻松跑、上肢力量或低负荷日。
+- Generated: 2026-12-19T10:54:02.805989+11:00
+- Conclusion: 恢复较好，今天可以正常训练；是否加码仍要看主观感觉和当天安排。
+- Today suggestion: 优先做正常训练。若中午有重腿力量，下午跑步保持轻松；若下午想做质量跑，中午力量只做上肢或核心。
 
 ## Data Status
 - today_date: 2026-12-19
@@ -14,14 +14,14 @@
 ## Recovery
 - date: 2026-12-19 00:00:00
 - weight: None
-- resting_hr: 43.0
-- hrv: None
+- resting_hr: 42.0
+- hrv: 74.0
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: None
-- sleep_hours: None
-- sleep_score: None
-- sleep_quality: None
+- sleep_secs: 29340.0
+- sleep_hours: 8.15
+- sleep_score: 86.0
+- sleep_quality: 2.0
 - avg_sleeping_hr: None
 - spo2: None
 - fatigue: None
@@ -35,11 +35,11 @@
 - window_start: 2026-12-13
 - window_end: 2026-12-19
 - days_with_recovery_data: 7
-- avg_sleep_hours: 6.34
+- avg_sleep_hours: 6.6
 - min_sleep_hours: 4.85
-- avg_sleep_score: 79.17
-- avg_hrv: 80.17
-- avg_resting_hr: 41.71
+- avg_sleep_score: 80.14
+- avg_hrv: 79.29
+- avg_resting_hr: 41.57
 - avg_sleeping_hr: None
 - low_sleep_score_days: 1
 
