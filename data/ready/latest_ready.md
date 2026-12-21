@@ -1,27 +1,27 @@
 # Daily Coach Report
 
-- Generated: 2026-12-21T12:17:20.982951+11:00
-- Conclusion: 恢复尚可，今天适合常规有氧或中等训练，不建议激进加码。
-- Today suggestion: 以轻松跑或常规有氧为主。只有在主观状态也不错时，才考虑中等质量训练。
+- Generated: 2026-12-22T07:52:39.685225+11:00
+- Conclusion: 恢复一般，今天更适合轻松有氧或降强度。
+- Today suggestion: 避免双强度，同一天只保留一个主要刺激；更稳的是轻松跑、上肢力量或低负荷日。
 
 ## Data Status
-- today_date: 2026-12-21
-- recovery_date: 2026-12-21
-- training_state_date: 2026-12-21
+- today_date: 2026-12-22
+- recovery_date: 2026-12-22
+- training_state_date: 2026-12-22
 - recovery_is_fresh: True
 - training_state_is_fresh: True
 
 ## Recovery
-- date: 2026-12-21 00:00:00
+- date: 2026-12-22 00:00:00
 - weight: None
-- resting_hr: 40.0
-- hrv: 81.0
+- resting_hr: 52.0
+- hrv: None
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: 23340.0
-- sleep_hours: 6.48
-- sleep_score: 83.0
-- sleep_quality: 2.0
+- sleep_secs: None
+- sleep_hours: None
+- sleep_score: None
+- sleep_quality: None
 - avg_sleeping_hr: None
 - spo2: None
 - fatigue: None
@@ -32,27 +32,27 @@
 - injury: None
 
 ## 7-Day Recovery Trend
-- window_start: 2026-12-15
-- window_end: 2026-12-21
+- window_start: 2026-12-16
+- window_end: 2026-12-22
 - days_with_recovery_data: 7
-- avg_sleep_hours: 6.47
+- avg_sleep_hours: 6.43
 - min_sleep_hours: 4.85
-- avg_sleep_score: 79.71
-- avg_hrv: 80.0
-- avg_resting_hr: 40.86
+- avg_sleep_score: 79.67
+- avg_hrv: 78.17
+- avg_resting_hr: 42.71
 - avg_sleeping_hr: None
 - low_sleep_score_days: 1
 
 ## Training State
-- date: 2026-12-21 00:00:00
-- ctl: 13.572517
-- atl: 10.940874
-- ramp_rate: -1.4495182
+- date: 2026-12-22 00:00:00
+- ctl: 13.253179
+- atl: 9.484402
+- ramp_rate: -2.4036026
 - ctl_load: 0.0
 - atl_load: 0.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 0.81
+- atl_ctl_ratio: 0.72
 
 ## Yesterday Primary Activity
 - id: i222936796
@@ -79,17 +79,10 @@
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
-- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-20', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
+- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-21', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
 - classification: {'label': 'other_activity', 'speed_vs_threshold_ratio': None, 'reason': '非核心跑步类型，暂按其他活动处理', 'distance_km': 1.1, 'duration_min': 13.2}
 
 ## 7-Day Activity Trend
-- window_start: 2026-12-15
-- window_end: 2026-12-21
-- activity_count: 2
-- total_training_load: 42.0
-- avg_training_load: 21.0
-- run_count: 1
-- run_distance_km: 7.0
 
 ## Signals To Watch
-- No strong warning signal from the available data.
+- 静息心率高于近7天均值，需留意疲劳或压力
