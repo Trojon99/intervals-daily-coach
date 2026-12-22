@@ -1,6 +1,6 @@
 # Daily Coach Report
 
-- Generated: 2026-12-22T07:52:39.685225+11:00
+- Generated: 2026-12-22T13:24:10.091736+11:00
 - Conclusion: 恢复一般，今天更适合轻松有氧或降强度。
 - Today suggestion: 避免双强度，同一天只保留一个主要刺激；更稳的是轻松跑、上肢力量或低负荷日。
 
@@ -14,14 +14,14 @@
 ## Recovery
 - date: 2026-12-22 00:00:00
 - weight: None
-- resting_hr: 52.0
-- hrv: None
+- resting_hr: 45.0
+- hrv: 56.0
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: None
-- sleep_hours: None
-- sleep_score: None
-- sleep_quality: None
+- sleep_secs: 28620.0
+- sleep_hours: 7.95
+- sleep_score: 84.0
+- sleep_quality: 2.0
 - avg_sleeping_hr: None
 - spo2: None
 - fatigue: None
@@ -35,11 +35,11 @@
 - window_start: 2026-12-16
 - window_end: 2026-12-22
 - days_with_recovery_data: 7
-- avg_sleep_hours: 6.43
+- avg_sleep_hours: 6.65
 - min_sleep_hours: 4.85
-- avg_sleep_score: 79.67
-- avg_hrv: 78.17
-- avg_resting_hr: 42.71
+- avg_sleep_score: 80.29
+- avg_hrv: 75.0
+- avg_resting_hr: 41.71
 - avg_sleeping_hr: None
 - low_sleep_score_days: 1
 
@@ -85,4 +85,5 @@
 ## 7-Day Activity Trend
 
 ## Signals To Watch
+- HRV 低于近7天均值，恢复可能偏弱
 - 静息心率高于近7天均值，需留意疲劳或压力
