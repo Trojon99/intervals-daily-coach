@@ -1,6 +1,6 @@
 # Daily Coach Report
 
-- Generated: 2026-12-22T13:24:10.091736+11:00
+- Generated: 2026-12-22T14:20:39.097431+11:00
 - Conclusion: 恢复一般，今天更适合轻松有氧或降强度。
 - Today suggestion: 避免双强度，同一天只保留一个主要刺激；更稳的是轻松跑、上肢力量或低负荷日。
 
