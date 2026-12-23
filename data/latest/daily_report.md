@@ -1,20 +1,20 @@
 # Daily Coach Report
 
-- Generated: 2026-12-23T13:24:42.215319+11:00
+- Generated: 2026-12-24T05:45:29.634795+11:00
 - Conclusion: 恢复一般，今天更适合轻松有氧或降强度。
 - Today suggestion: 避免双强度，同一天只保留一个主要刺激；更稳的是轻松跑、上肢力量或低负荷日。
 
 ## Data Status
-- today_date: 2026-12-23
-- recovery_date: 2026-12-23
-- training_state_date: 2026-12-23
+- today_date: 2026-12-24
+- recovery_date: 2026-12-24
+- training_state_date: 2026-12-24
 - recovery_is_fresh: True
 - training_state_is_fresh: True
 
 ## Recovery
-- date: 2026-12-23 00:00:00
+- date: 2026-12-24 00:00:00
 - weight: None
-- resting_hr: 46.0
+- resting_hr: 76.0
 - hrv: None
 - hrv_sdnn: None
 - readiness: None
@@ -32,27 +32,27 @@
 - injury: None
 
 ## 7-Day Recovery Trend
-- window_start: 2026-12-17
-- window_end: 2026-12-23
+- window_start: 2026-12-18
+- window_end: 2026-12-24
 - days_with_recovery_data: 7
-- avg_sleep_hours: 6.76
+- avg_sleep_hours: 6.86
 - min_sleep_hours: 4.85
-- avg_sleep_score: 80.5
-- avg_hrv: 73.5
-- avg_resting_hr: 42.43
+- avg_sleep_score: 81.33
+- avg_hrv: 72.0
+- avg_resting_hr: 46.71
 - avg_sleeping_hr: None
 - low_sleep_score_days: 1
 
 ## Training State
-- date: 2026-12-23 00:00:00
-- ctl: 12.824669
-- atl: 7.967097
-- ramp_rate: -2.3258867
+- date: 2026-12-24 00:00:00
+- ctl: 12.522926
+- atl: 6.9065003
+- ramp_rate: -2.271162
 - ctl_load: 0.0
 - atl_load: 0.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 0.62
+- atl_ctl_ratio: 0.55
 
 ## Yesterday Primary Activity
 - id: i222936796
@@ -79,7 +79,7 @@
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
-- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-22', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
+- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-23', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
 - classification: {'label': 'other_activity', 'speed_vs_threshold_ratio': None, 'reason': '非核心跑步类型，暂按其他活动处理', 'distance_km': 1.1, 'duration_min': 13.2}
 
 ## 7-Day Activity Trend
