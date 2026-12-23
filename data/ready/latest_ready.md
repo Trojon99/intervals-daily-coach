@@ -1,27 +1,27 @@
 # Daily Coach Report
 
-- Generated: 2026-12-22T14:20:39.097431+11:00
+- Generated: 2026-12-23T11:45:37.913639+11:00
 - Conclusion: 恢复一般，今天更适合轻松有氧或降强度。
 - Today suggestion: 避免双强度，同一天只保留一个主要刺激；更稳的是轻松跑、上肢力量或低负荷日。
 
 ## Data Status
-- today_date: 2026-12-22
-- recovery_date: 2026-12-22
-- training_state_date: 2026-12-22
+- today_date: 2026-12-23
+- recovery_date: 2026-12-23
+- training_state_date: 2026-12-23
 - recovery_is_fresh: True
 - training_state_is_fresh: True
 
 ## Recovery
-- date: 2026-12-22 00:00:00
+- date: 2026-12-23 00:00:00
 - weight: None
-- resting_hr: 45.0
-- hrv: 56.0
+- resting_hr: 46.0
+- hrv: None
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: 28620.0
-- sleep_hours: 7.95
-- sleep_score: 84.0
-- sleep_quality: 2.0
+- sleep_secs: None
+- sleep_hours: None
+- sleep_score: None
+- sleep_quality: None
 - avg_sleeping_hr: None
 - spo2: None
 - fatigue: None
@@ -32,27 +32,27 @@
 - injury: None
 
 ## 7-Day Recovery Trend
-- window_start: 2026-12-16
-- window_end: 2026-12-22
+- window_start: 2026-12-17
+- window_end: 2026-12-23
 - days_with_recovery_data: 7
-- avg_sleep_hours: 6.65
+- avg_sleep_hours: 6.76
 - min_sleep_hours: 4.85
-- avg_sleep_score: 80.29
-- avg_hrv: 75.0
-- avg_resting_hr: 41.71
+- avg_sleep_score: 80.5
+- avg_hrv: 73.5
+- avg_resting_hr: 42.43
 - avg_sleeping_hr: None
 - low_sleep_score_days: 1
 
 ## Training State
-- date: 2026-12-22 00:00:00
-- ctl: 13.253179
-- atl: 9.484402
-- ramp_rate: -2.4036026
+- date: 2026-12-23 00:00:00
+- ctl: 12.824669
+- atl: 7.967097
+- ramp_rate: -2.3258867
 - ctl_load: 0.0
 - atl_load: 0.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 0.72
+- atl_ctl_ratio: 0.62
 
 ## Yesterday Primary Activity
 - id: i222936796
@@ -79,11 +79,10 @@
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
-- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-21', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
+- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-22', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
 - classification: {'label': 'other_activity', 'speed_vs_threshold_ratio': None, 'reason': '非核心跑步类型，暂按其他活动处理', 'distance_km': 1.1, 'duration_min': 13.2}
 
 ## 7-Day Activity Trend
 
 ## Signals To Watch
-- HRV 低于近7天均值，恢复可能偏弱
 - 静息心率高于近7天均值，需留意疲劳或压力
