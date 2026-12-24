@@ -1,27 +1,27 @@
 # Daily Coach Report
 
-- Generated: 2026-12-24T13:40:41.430238+11:00
-- Conclusion: 恢复较好，今天可以正常训练；是否加码仍要看主观感觉和当天安排。
-- Today suggestion: 优先做正常训练。若中午有重腿力量，下午跑步保持轻松；若下午想做质量跑，中午力量只做上肢或核心。
+- Generated: 2026-12-25T05:24:30.704068+11:00
+- Conclusion: 恢复偏弱，今天不适合高强度，优先恢复。
+- Today suggestion: 更适合休息、走路、拉伸或非常轻的恢复活动。若有不适或疲劳延续，连续观察。
 
 ## Data Status
-- today_date: 2026-12-24
-- recovery_date: 2026-12-24
-- training_state_date: 2026-12-24
+- today_date: 2026-12-25
+- recovery_date: 2026-12-25
+- training_state_date: 2026-12-25
 - recovery_is_fresh: True
 - training_state_is_fresh: True
 
 ## Recovery
-- date: 2026-12-24 00:00:00
+- date: 2026-12-25 00:00:00
 - weight: None
-- resting_hr: 39.0
-- hrv: 83.0
+- resting_hr: 44.0
+- hrv: 69.0
 - hrv_sdnn: None
 - readiness: None
-- sleep_secs: 25190.0
-- sleep_hours: 7.0
-- sleep_score: 86.0
-- sleep_quality: 2.0
+- sleep_secs: 2700.0
+- sleep_hours: 0.75
+- sleep_score: 29.0
+- sleep_quality: 4.0
 - avg_sleeping_hr: None
 - spo2: None
 - fatigue: None
@@ -32,27 +32,27 @@
 - injury: None
 
 ## 7-Day Recovery Trend
-- window_start: 2026-12-18
-- window_end: 2026-12-24
+- window_start: 2026-12-19
+- window_end: 2026-12-25
 - days_with_recovery_data: 7
-- avg_sleep_hours: 6.88
-- min_sleep_hours: 4.85
-- avg_sleep_score: 82.0
-- avg_hrv: 73.57
-- avg_resting_hr: 41.43
+- avg_sleep_hours: 6.29
+- min_sleep_hours: 0.75
+- avg_sleep_score: 76.86
+- avg_hrv: 73.86
+- avg_resting_hr: 41.57
 - avg_sleeping_hr: None
 - low_sleep_score_days: 1
 
 ## Training State
-- date: 2026-12-24 00:00:00
-- ctl: 12.522926
-- atl: 6.9065003
-- ramp_rate: -2.271162
+- date: 2026-12-25 00:00:00
+- ctl: 12.228283
+- atl: 5.9870925
+- ramp_rate: -2.2177258
 - ctl_load: 0.0
 - atl_load: 0.0
 - ride_eftp: None
 - run_eftp: None
-- atl_ctl_ratio: 0.55
+- atl_ctl_ratio: 0.49
 
 ## Yesterday Primary Activity
 - id: i222936796
@@ -79,10 +79,11 @@
 - icu_eftp: None
 - icu_average_watts: None
 - icu_normalized_watts: None
-- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-23', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
+- selection_meta: {'selection_mode': 'latest_activity_fallback', 'candidate_count': 1, 'target_date': '2026-12-24', 'selection_rule': '昨天没有活动，回退到最近一条活动。'}
 - classification: {'label': 'other_activity', 'speed_vs_threshold_ratio': None, 'reason': '非核心跑步类型，暂按其他活动处理', 'distance_km': 1.1, 'duration_min': 13.2}
 
 ## 7-Day Activity Trend
 
 ## Signals To Watch
-- No strong warning signal from the available data.
+- 昨晚睡眠时长偏短，优先按恢复不足处理
+- 昨晚睡眠明显低于近7天均值
