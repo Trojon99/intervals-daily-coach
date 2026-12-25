@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:45:56.250279+11:00",
+  "generated_at": "2026-12-25T13:36:01.137204+11:00",
   "timezone": "Australia/Sydney",
   "source": "Intervals.icu API",
   "data_status": {
@@ -9,9 +9,9 @@
     "recovery_is_fresh": true,
     "training_state_is_fresh": true
   },
-  "conclusion": "恢复偏弱，今天不适合高强度，优先恢复。",
-  "today_training_suggestion": "更适合休息、走路、拉伸或非常轻的恢复活动。若有不适或疲劳延续，连续观察。",
-  "internal_score": -4,
+  "conclusion": "恢复较好，今天可以正常训练；是否加码仍要看主观感觉和当天安排。",
+  "today_training_suggestion": "优先做正常训练。若中午有重腿力量，下午跑步保持轻松；若下午想做质量跑，中午力量只做上肢或核心。",
+  "internal_score": 4,
   "recovery": {
     "date": "2026-12-25 00:00:00",
     "weight": null,
@@ -19,10 +19,10 @@
     "hrv": 69.0,
     "hrv_sdnn": null,
     "readiness": null,
-    "sleep_secs": 2700.0,
-    "sleep_hours": 0.75,
-    "sleep_score": 29.0,
-    "sleep_quality": 4.0,
+    "sleep_secs": 27540.0,
+    "sleep_hours": 7.65,
+    "sleep_score": 89.0,
+    "sleep_quality": 2.0,
     "avg_sleeping_hr": null,
     "spo2": null,
     "fatigue": null,
@@ -36,13 +36,13 @@
     "window_start": "2026-12-19",
     "window_end": "2026-12-25",
     "days_with_recovery_data": 7,
-    "avg_sleep_hours": 6.29,
-    "min_sleep_hours": 0.75,
-    "avg_sleep_score": 76.86,
+    "avg_sleep_hours": 7.28,
+    "min_sleep_hours": 6.48,
+    "avg_sleep_score": 85.43,
     "avg_hrv": 73.86,
     "avg_resting_hr": 41.29,
     "avg_sleeping_hr": null,
-    "low_sleep_score_days": 1
+    "low_sleep_score_days": 0
   },
   "training_state": {
     "date": "2026-12-25 00:00:00",
@@ -95,10 +95,7 @@
     }
   },
   "activity_trend_7d": {},
-  "health_signals_to_watch": [
-    "昨晚睡眠时长偏短，优先按恢复不足处理",
-    "昨晚睡眠明显低于近7天均值"
-  ],
+  "health_signals_to_watch": [],
   "analysis_order": [
     "direct_conclusion",
     "recovery",
