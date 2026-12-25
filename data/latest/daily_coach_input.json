@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:24:30.704068+11:00",
+  "generated_at": "2026-12-25T11:45:56.250279+11:00",
   "timezone": "Australia/Sydney",
   "source": "Intervals.icu API",
   "data_status": {
@@ -15,7 +15,7 @@
   "recovery": {
     "date": "2026-12-25 00:00:00",
     "weight": null,
-    "resting_hr": 44.0,
+    "resting_hr": 42.0,
     "hrv": 69.0,
     "hrv_sdnn": null,
     "readiness": null,
@@ -40,7 +40,7 @@
     "min_sleep_hours": 0.75,
     "avg_sleep_score": 76.86,
     "avg_hrv": 73.86,
-    "avg_resting_hr": 41.57,
+    "avg_resting_hr": 41.29,
     "avg_sleeping_hr": null,
     "low_sleep_score_days": 1
   },

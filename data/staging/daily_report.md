@@ -1,6 +1,6 @@
 # Daily Coach Report
 
-- Generated: 2026-12-25T05:24:30.704068+11:00
+- Generated: 2026-12-25T11:45:56.250279+11:00
 - Conclusion: 恢复偏弱，今天不适合高强度，优先恢复。
 - Today suggestion: 更适合休息、走路、拉伸或非常轻的恢复活动。若有不适或疲劳延续，连续观察。
 
@@ -14,7 +14,7 @@
 ## Recovery
 - date: 2026-12-25 00:00:00
 - weight: None
-- resting_hr: 44.0
+- resting_hr: 42.0
 - hrv: 69.0
 - hrv_sdnn: None
 - readiness: None
@@ -39,7 +39,7 @@
 - min_sleep_hours: 0.75
 - avg_sleep_score: 76.86
 - avg_hrv: 73.86
-- avg_resting_hr: 41.57
+- avg_resting_hr: 41.29
 - avg_sleeping_hr: None
 - low_sleep_score_days: 1
 
